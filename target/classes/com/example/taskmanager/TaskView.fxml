@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.taskmanager.controllers.TaskController">
+
+    <!-- LEFT: logo + intentional blank space (sidebar) -->
+    <left>
+        <VBox spacing="16" styleClass="sidebar">
+            <padding>
+                <Insets top="16" right="0" bottom="16" left="16"/>
+            </padding>
+
+            <!-- Large logo on the top-left -->
+            <ImageView fx:id="logoView"
+                       fitHeight="120"
+                       preserveRatio="true"
+                       pickOnBounds="true"/>
+
+            <!-- Spacer (keeps blank space for future content) -->
+            <Region VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </left>
+
+    <!-- CENTER: content column with two rounded cards -->
+    <center>
+        <VBox spacing="12" styleClass="content">
+            <padding>
+                <!-- right column padding; add a bit on top so it lines up visually -->
+                <Insets top="24" right="24" bottom="24" left="8"/>
+            </padding>
+
+            <!-- Card 1: task input controls -->
+            <HBox spacing="12" styleClass="card">
+                <padding>
+                    <Insets top="12" right="12" bottom="12" left="12"/>
+                </padding>
+
+                <TextField fx:id="taskNameField" promptText="Enter Task Name" />
+                <ChoiceBox fx:id="difficultyChoice" />
+                <Button text="Add Task" onAction="#handleAddTask" />
+            </HBox>
+
+            <!-- Card 2: task list (fills remaining height) -->
+            <StackPane styleClass="card" VBox.vgrow="ALWAYS">
+                <padding>
+                    <Insets top="8" right="8" bottom="8" left="8"/>
+                </padding>
+                <ListView fx:id="taskList" StackPane.alignment="TOP_LEFT" />
+            </StackPane>
+        </VBox>
+    </center>
+
+</BorderPane>

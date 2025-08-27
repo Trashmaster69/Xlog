@@ -1,0 +1,62 @@
+/* Base */
+.root {
+    -fx-background-color: #ffffff;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Sidebar (logo area) */
+.sidebar {
+    -fx-min-width: 140;   /* width of left column / blank area */
+    -fx-max-width: 220;
+}
+
+/* Content column */
+.content {
+    -fx-fill-width: true;
+}
+
+/* “Card” look (like your mock) */
+.card {
+    -fx-background-color: #f7f8fa;       /* soft light gray */
+    -fx-background-radius: 12;
+    -fx-border-color: #e6e8ec;           /* very subtle outline */
+    -fx-border-radius: 12;
+}
+
+/* Inputs */
+.text-field, .choice-box {
+    -fx-background-color: #f4f6f8;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #e0e4e8;
+    -fx-prompt-text-fill: #7a7f85;
+    -fx-text-fill: #222;
+    -fx-padding: 6 12;
+}
+
+/* Buttons (green accent) */
+.button {
+    -fx-background-color: #22c55e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 8 14;
+}
+.button:hover {
+    -fx-background-color: #16a34a;
+}
+
+/* List styling to feel like a card body */
+.list-view {
+    -fx-background-color: transparent;
+}
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #222;
+    -fx-padding: 10 12;
+}
+.list-cell:filled:selected {
+    -fx-background-color: #e7f7ee;
+    -fx-text-fill: #111;
+}

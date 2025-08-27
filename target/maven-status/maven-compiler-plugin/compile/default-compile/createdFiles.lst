@@ -1,0 +1,5 @@
+com\example\taskmanager\db\Database.class
+com\example\taskmanager\controllers\TaskController.class
+com\example\taskmanager\MainApp.class
+com\example\taskmanager\dao\TaskDAO.class
+com\example\taskmanager\models\Task.class
